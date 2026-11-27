@@ -1,0 +1,11 @@
+<resources>
+    <color name="brand_primary">#1565C0</color>
+    <color name="brand_primary_dark">#0D47A1</color>
+    <color name="syriatel_color">#D32F2F</color>
+    <color name="mtn_color">#F9A825</color>
+    <color name="background">#F5F6FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#6E6E73</color>
+    <color name="white">#FFFFFF</color>
+</resources>
